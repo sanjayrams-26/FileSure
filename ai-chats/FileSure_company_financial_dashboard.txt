@@ -1,0 +1,38 @@
+FileSure company financial dashboard
+====================================
+
+You:
+Project Description – FileSure: A Company’s Story
+Project Title: AI-Powered Company Financial Story & Filing Analytics Dashboard
+Project Overview:
+The project is to develop a responsive web application that transforms complex company filing records into a simple, interactive, and easy-to-understand business story.
+Using a fictional Indian company’s financial statements and MCA filing data, the application presents the company's year-by-year business performance, revenue and profit trends, important corporate events, and potential financial irregularities.
+Instead of making users manually analyse lengthy financial documents, the platform provides meaningful insights through interactive charts, timelines, financial summaries, and automated data validation.
+Key Features
+
+Company Overview: Displays company information, financial highlights, and business performance.
+Year-by-Year Timeline: Presents important company events and changes based on annual filings.
+Financial Analytics: Visualizes revenue, expenses, profit, and financial growth using interactive charts.
+Data Anomaly Detection: Identifies missing values, inconsistent figures, unusual financial changes, and suspicious data.
+Data Quality Transparency: Explains detected problems and how missing or incorrect information has been handled.
+JSON Download: Allows users to download the original and processed company filing information in JSON format.
+Responsive Design: Provides a smooth experience across desktops, tablets, and mobile devices.
+
+Main Objective
+To make company financial information accessible and understandable for business owners, Chartered Accountants, lawyers, investors, and other professionals by converting raw corporate filings into meaningful business insights.
+i need sample html,css,js code
+
+Claude:
+I'll build you a small working starter dashboard from your filings file, with separate HTML, CSS and JS.
+I’ve made you a starter FileSure dashboard using your filings data. Download filesure.zip, unzip it and open index.html in a browser; no server or installation is needed. I haven’t run or previewed it, so tell me if anything looks off.
+It includes the overview, yearly chart and table, timeline, data quality notes, both JSON downloads and a mobile-friendly layout.
+Check these points in your data before presenting the project:
+
+FY 2023-24 (S1239) says 8.91 lakhs, but it is almost certainly crores. The code converts it and marks it as an assumption.
+FY 2020-21 has no accounts, so it is left blank.
+Loan S1190 shows repayment before the loan was registered.
+FY 2021-22 has revised accounts, and the later version is used.
+S1081 appears twice, so one copy is removed.
+
+Your file has no expense figures, so expenses are estimated as revenue minus profit. Say so in your project report, since that can include tax and other items.
+The anomaly detection here is rule-based. Your title says “AI-Powered”, so a sensible next step is to add an AI-written summary of each year, using only the checked figures.
